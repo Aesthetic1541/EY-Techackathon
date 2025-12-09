@@ -1,0 +1,51 @@
+Provider_ID,Name,Specialty,Phone,Address,License,Phone_Valid,License_Valid,Address_Valid,Confidence_Score
+1,Patricia Johnson,Pediatrics,+1-921-351-6830,"185 Main St, Houston, CA",LIC83171,Yes,Yes,Yes,100.0
+2,John Johnson,Cardiology,+1-868-417-3008,"284 Main St, New York, CA",LIC58326,Yes,Yes,Yes,100.0
+3,James Brown,Orthopedics,+1-423-242-7135,"648 Main St, Los Angeles, TX",LIC28843,Yes,Yes,Yes,100.0
+4,James Smith,Cardiology,+1-326-647-6922,"946 Main St, Chicago, CA",LIC27122,Yes,Yes,Yes,100.0
+5,Patricia Smith,Pediatrics,+1-956-739-4934,"549 Main St, Chicago, IL",LIC62319,Yes,Yes,Yes,100.0
+6,Robert Brown,Dermatology,000-000-0000,"222 Main St, New York, CA",LIC24284,No,Yes,Yes,66.66666666666666
+7,John Johnson,Cardiology,+1-257-304-6289,"109 Main St, Los Angeles, NY",LIC29999,Yes,Yes,Yes,100.0
+8,Robert Smith,Dermatology,+1-216-759-2845,"741 Main St, New York, CA",LIC44637,Yes,Yes,Yes,100.0
+9,Robert Taylor,Dermatology,+1-737-615-5795,"793 Main St, Houston, TX",LIC43839,Yes,Yes,Yes,100.0
+10,Robert Taylor,Orthopedics,+1-314-447-2433,"281 Main St, Chicago, TX",LIC98797,Yes,Yes,Yes,100.0
+11,Mary Brown,Cardiology,000-000-0000,"366 Main St, Houston, NY",LIC21925,No,Yes,Yes,66.66666666666666
+12,Robert Taylor,Orthopedics,+1-653-682-6284,"457 Main St, Houston, CA",LIC56730,Yes,Yes,Yes,100.0
+13,James Brown,Cardiology,+1-427-249-8970,"273 Main St, Los Angeles, IL",LIC19165,Yes,Yes,Yes,100.0
+14,Patricia Brown,Cardiology,+1-621-613-6526,"893 Main St, Chicago, TX",LIC89345,Yes,Yes,Yes,100.0
+15,James Brown,Dermatology,+1-774-598-5730,"726 Main St, Chicago, TX",LIC44468,Yes,Yes,Yes,100.0
+16,James Thomas,Orthopedics,+1-917-993-6031,"802 Main St, Chicago, NY",LIC57217,Yes,Yes,Yes,100.0
+17,Patricia Anderson,Dermatology,+1-993-543-2687,"661 Main St, Chicago, IL",LIC42986,Yes,Yes,Yes,100.0
+18,Linda Thomas,Orthopedics,000-000-0000,"782 Main St, Los Angeles, NY",LIC55378,No,Yes,Yes,66.66666666666666
+19,Mary Anderson,Dermatology,000-000-0000,"109 Main St, Chicago, NY",LIC38020,No,Yes,Yes,66.66666666666666
+20,Patricia Thomas,Pediatrics,+1-988-753-5810,"862 Main St, New York, CA",LIC82058,Yes,Yes,Yes,100.0
+21,Linda Anderson,Orthopedics,+1-320-463-7264,"810 Main St, Houston, NY",LIC36448,Yes,Yes,Yes,100.0
+22,Mary Johnson,Dermatology,+1-844-615-3557,"325 Main St, Houston, IL",LIC81361,Yes,Yes,Yes,100.0
+23,Mary Smith,Pediatrics,+1-924-321-6299,"295 Main St, New York, CA",LIC63993,Yes,Yes,Yes,100.0
+24,John Brown,Dermatology,+1-745-606-2391,"811 Main St, Los Angeles, TX",LIC95176,Yes,Yes,Yes,100.0
+25,Linda Brown,Pediatrics,+1-617-468-3035,"582 Main St, Chicago, IL",LIC82501,Yes,Yes,Yes,100.0
+26,Patricia Thomas,Cardiology,+1-545-741-1355,"843 Main St, New York, CA",LIC67703,Yes,Yes,Yes,100.0
+27,John Taylor,Pediatrics,+1-571-821-1851,"208 Main St, New York, TX",LIC80698,Yes,Yes,Yes,100.0
+28,Mary Johnson,Dermatology,+1-680-735-1708,"650 Main St, Chicago, CA",LIC31204,Yes,Yes,Yes,100.0
+29,John Taylor,Pediatrics,+1-247-495-5080,"997 Main St, Los Angeles, TX",LIC51299,Yes,Yes,Yes,100.0
+30,Mary Brown,Pediatrics,+1-971-851-4310,"743 Main St, Chicago, IL",LIC24938,Yes,Yes,Yes,100.0
+31,Robert Anderson,Cardiology,+1-730-471-1023,"602 Main St, Houston, CA",LIC60549,Yes,Yes,Yes,100.0
+32,Patricia Johnson,Pediatrics,+1-286-117-9668,"743 Main St, Houston, TX",LIC21154,Yes,Yes,Yes,100.0
+33,James Smith,Cardiology,+1-554-729-2032,"268 Main St, New York, CA",LIC92603,Yes,Yes,Yes,100.0
+34,Linda Thomas,Dermatology,000-000-0000,"916 Main St, Chicago, CA",LIC57164,No,Yes,Yes,66.66666666666666
+35,Mary Thomas,Orthopedics,+1-915-138-9256,"134 Main St, New York, CA",LIC80621,Yes,Yes,Yes,100.0
+36,John Thomas,Pediatrics,+1-644-270-1382,"329 Main St, Houston, NY",LIC65855,Yes,Yes,Yes,100.0
+37,Patricia Thomas,Orthopedics,+1-261-736-2872,"147 Main St, New York, CA",LIC57158,Yes,Yes,Yes,100.0
+38,John Anderson,Orthopedics,+1-904-628-5555,"226 Main St, Houston, NY",LIC65633,Yes,Yes,Yes,100.0
+39,Mary Anderson,Pediatrics,+1-572-310-4161,"728 Main St, New York, NY",LIC19245,Yes,Yes,Yes,100.0
+40,Mary Thomas,Orthopedics,000-000-0000,"189 Main St, Chicago, IL",LIC45788,No,Yes,Yes,66.66666666666666
+41,Patricia Johnson,Dermatology,000-000-0000,"915 Main St, Houston, NY",LIC57205,No,Yes,Yes,66.66666666666666
+42,Patricia Anderson,Cardiology,+1-835-183-1928,"514 Main St, New York, TX",LIC31929,Yes,Yes,Yes,100.0
+43,Mary Anderson,Cardiology,+1-424-141-2424,"998 Main St, Los Angeles, NY",LIC10353,Yes,Yes,Yes,100.0
+44,Linda Taylor,Dermatology,000-000-0000,"155 Main St, Los Angeles, CA",LIC45930,No,Yes,Yes,66.66666666666666
+45,John Thomas,Cardiology,+1-664-543-9523,"868 Main St, Los Angeles, NY",LIC78056,Yes,Yes,Yes,100.0
+46,Robert Smith,Pediatrics,+1-983-307-2834,"211 Main St, Los Angeles, NY",LIC74783,Yes,Yes,Yes,100.0
+47,Patricia Anderson,Dermatology,+1-831-249-3894,"214 Main St, Houston, IL",LIC18563,Yes,Yes,Yes,100.0
+48,Patricia Brown,Pediatrics,+1-723-791-8505,"441 Main St, Chicago, TX",LIC42588,Yes,Yes,Yes,100.0
+49,John Taylor,Dermatology,000-000-0000,"253 Main St, Chicago, CA",LIC64335,No,Yes,Yes,66.66666666666666
+50,James Smith,Pediatrics,+1-703-620-7355,"267 Main St, Chicago, NY",LIC80854,Yes,Yes,Yes,100.0
